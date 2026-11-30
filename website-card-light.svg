@@ -2,13 +2,15 @@
   <title id="title">Personal Research Website</title>
   <desc id="desc">Research, Publications, CV — alexandraxyonov.github.io</desc>
   <rect x=".5" y=".5" width="719" height="111" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <g transform="translate(24 37)" stroke="#0969da" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="19" cy="19" r="17"/><ellipse cx="19" cy="19" rx="8" ry="17"/><path d="M2 19h34"/>
-  </g>
+  <svg x="20" y="32" width="48" height="48" viewBox="0 0 64 64" aria-hidden="true">
+    <rect width="64" height="64" rx="10" fill="#f8f6ef" stroke="#d7d0c4"/>
+    <path fill="#1a1916" fill-rule="evenodd" d="M5 44 15 19h7l10 25h-7l-2-6h-9l-2 6H5Zm11-12h5l-2.5-7-2.5 7Zm14 12 10-25h7l10 25h-7l-2-6h-9l-2 6h-7Zm11-12h5l-2.5-7-2.5 7Z"/>
+    <path fill="#ad3523" d="M54 47h6v6h-6z"/>
+  </svg>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
-    <text x="80" y="36" font-size="20" font-weight="600" fill="#0969da">Personal Research Website</text>
-    <text x="80" y="62" font-size="15" fill="#24292f">Research · Publications · CV</text>
-    <text x="80" y="86" font-size="13" fill="#57606a">alexandraxyonov.github.io</text>
+    <text x="84" y="36" font-size="20" font-weight="600" fill="#0969da">Personal Research Website</text>
+    <text x="84" y="62" font-size="15" fill="#24292f">Research · Publications · CV</text>
+    <text x="84" y="86" font-size="13" fill="#57606a">alexandraxyonov.github.io</text>
   </g>
   <path d="M670 65l20-20m-16 0h16v16" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
