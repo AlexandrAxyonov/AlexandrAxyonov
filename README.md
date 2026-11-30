@@ -1,4 +1,4 @@
-<a href="https://alexandraxyonov.github.io/">
+<a href="https://alexandraxyonov.github.io/" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./website-card.svg">
     <source media="(prefers-color-scheme: light)" srcset="./website-card-light.svg">
